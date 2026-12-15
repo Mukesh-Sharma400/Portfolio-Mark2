@@ -1,11 +1,10 @@
-import { routes, socialLinks } from "@/app/data/site";
+import { profile, routes, socialLinks } from "@/app/data/site";
 import Link from "next/link";
 import Image from "next/image";
 import styled from "styled-components";
 import { ThemeSwitch } from "./ThemeSwitch";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
-import profilePic from "#/profile-picture.webp";
 
 export function Header() {
   const pathname = usePathname();
@@ -22,8 +21,8 @@ export function Header() {
           {pathname === "/" ? (
             <Image
               className="rounded-3"
-              src={profilePic}
-              alt="Profile Picture"
+              src={profile.photo}
+              alt={profile.name}
               width={50}
               height={50}
             />
@@ -33,8 +32,8 @@ export function Header() {
             </HomeButton>
           )}
           <div>
-            <MyName>Mukesh Sharma</MyName>
-            <MyDesc>FULL STACK DEVELOPER</MyDesc>
+            <MyName>{profile.name}</MyName>
+            <MyDesc>{profile.role}</MyDesc>
           </div>
         </PicNameWrapper>
         <SwitchMenuWrapper>

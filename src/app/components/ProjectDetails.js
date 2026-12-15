@@ -1,6 +1,7 @@
 "use client";
 
 import { projects } from "@/app/data/projects";
+import { projectsPage } from "@/app/data/pages";
 import Link from "next/link";
 import Image from "next/image";
 import styled from "styled-components";
@@ -48,7 +49,7 @@ export function ProjectDetails({ slug }) {
         </TimeLine>
       </ImageTimelineWrapper>
       <Divider />
-      <HeadingTwo>Check Out More</HeadingTwo>
+      <HeadingTwo>{projectsPage.relatedHeading}</HeadingTwo>
       <ProjectsWrapper>
         {project.related.map((relSlug, index) => {
           const rel = projects[relSlug];

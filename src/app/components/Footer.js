@@ -1,3 +1,4 @@
+import { profile } from "@/app/data/site";
 import Link from "next/link";
 import styled from "styled-components";
 
@@ -7,7 +8,7 @@ export function Footer() {
   return (
     <DisplayWrapper>
       <p>
-        Designed and Developed by <Route href="/about">Mukesh Sharma</Route>{" "}
+        Designed and Developed by <Route href="/about">{profile.name}</Route>{" "}
         &nbsp;·&nbsp; © {currentYear} Portfolio
       </p>
     </DisplayWrapper>

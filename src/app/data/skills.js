@@ -25,41 +25,50 @@ import bitbucketIcon from "#/bitbucket.webp";
 import bootstrapIcon from "#/bootstrap.webp";
 import typescriptIcon from "#/typescript.webp";
 
-export const skills = {
-  frontend: [
-    { name: "HTML", image: htmlIcon },
-    { name: "CSS", image: cssIcon },
-    { name: "JavaScript", image: javascriptIcon },
-    { name: "TypeScript", image: typescriptIcon },
-    { name: "ReactJS", image: reactIcon },
-    { name: "NextJS", image: nextjsIcon },
-    { name: "Angular", image: angularIcon },
-    { name: "Styled", image: styledComponentsIcon },
-    { name: "Material", image: materialUiIcon },
-    { name: "Bootstrap", image: bootstrapIcon },
-    { name: "Tailwind", image: tailwindIcon },
-  ],
-  backend: [
-    { name: "NodeJS", image: nodejsIcon },
-    { name: "ExpressJS", image: expressIcon },
-    { name: "MongoDB", image: mongodbIcon },
-    { name: "SQL", image: sqlIcon },
-    { name: "Redis", image: redisIcon },
-    // { name: "RESTful APIs", image: api }, // optional if you have an icon
-    // { name: "Third-party Integrations", image: integration }, // optional
-  ],
-  devops: [
-    { name: "Docker", image: dockerIcon },
-    { name: "OpenShift", image: openshiftIcon },
-    { name: "Jenkins", image: jenkinsIcon },
-    { name: "Git", image: gitIcon },
-    { name: "GitHub", image: githubIcon },
-    { name: "Bitbucket", image: bitbucketIcon },
-    { name: "Postman", image: postmanIcon },
-    { name: "Agile", image: agileIcon },
-    // { name: "API Testing", image: testing }, // optional if you have an icon
-  ],
-};
+export const skillCategories = [
+  {
+    title: "Frontend & UI",
+    skills: [
+      { name: "HTML", image: htmlIcon },
+      { name: "CSS", image: cssIcon },
+      { name: "JavaScript", image: javascriptIcon },
+      { name: "TypeScript", image: typescriptIcon },
+      { name: "ReactJS", image: reactIcon },
+      { name: "NextJS", image: nextjsIcon },
+      { name: "Angular", image: angularIcon },
+      { name: "Styled", image: styledComponentsIcon },
+      { name: "Material", image: materialUiIcon },
+      { name: "Bootstrap", image: bootstrapIcon },
+      { name: "Tailwind", image: tailwindIcon },
+    ],
+  },
+  {
+    title: "Backend & Databases",
+    skills: [
+      { name: "NodeJS", image: nodejsIcon },
+      { name: "ExpressJS", image: expressIcon },
+      { name: "MongoDB", image: mongodbIcon },
+      { name: "SQL", image: sqlIcon },
+      { name: "Redis", image: redisIcon },
+      // { name: "RESTful APIs", image: api }, // optional if you have an icon
+      // { name: "Third-party Integrations", image: integration }, // optional
+    ],
+  },
+  {
+    title: "DevOps & Tools",
+    skills: [
+      { name: "Docker", image: dockerIcon },
+      { name: "OpenShift", image: openshiftIcon },
+      { name: "Jenkins", image: jenkinsIcon },
+      { name: "Git", image: gitIcon },
+      { name: "GitHub", image: githubIcon },
+      { name: "Bitbucket", image: bitbucketIcon },
+      { name: "Postman", image: postmanIcon },
+      { name: "Agile", image: agileIcon },
+      // { name: "API Testing", image: testing }, // optional if you have an icon
+    ],
+  },
+];
 
 // Home page "Skills" strip (short labels to fit the layout)
 export const featuredSkills = [

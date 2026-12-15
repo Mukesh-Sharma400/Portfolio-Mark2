@@ -1,5 +1,6 @@
 "use client";
 
+import { testimonialsPage } from "@/app/data/pages";
 import { highlightedTestimonial, testimonials } from "@/app/data/testimonials";
 import Image from "next/image";
 import styled from "styled-components";
@@ -9,15 +10,9 @@ import { TestimonialCard } from "@/app/components/TestimonialCard";
 import Masonry, { ResponsiveMasonry } from "react-responsive-masonry";
 
 export default function Testimonials() {
-  const pageData = {
-    heading: "Testimonials",
-    description:
-      "Read what others have to say about experiences and collaborations",
-  };
-
   return (
     <BaseLayout>
-      <PageHeader pageData={pageData} />
+      <PageHeader pageData={testimonialsPage} />
       <TestimonialsWrapper>
         <Testimonial data-aos="zoom-in-up">
           <Message>❝{highlightedTestimonial.message}❞</Message>
