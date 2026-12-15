@@ -41,10 +41,13 @@ export default function Contact() {
     window.location.href = telUrl;
   };
 
-  const handleCopyEmail = () => {
-    const emailToCopy = profile.email;
-    copy(emailToCopy);
-    showToastMethod("Email copied to clipboard");
+  const handleCopyEmail = async () => {
+    try {
+      await copy(profile.email);
+      showToastMethod("Email copied to clipboard");
+    } catch {
+      showToastMethod("Couldn't copy the email address");
+    }
   };
 
   const handleSendMessage = (e) => {
@@ -55,8 +58,8 @@ export default function Contact() {
       const nameInput = form.current.elements.from_name;
       const emailInput = form.current.elements.from_email;
       const messageInput = form.current.elements.message;
-      if (nameInput.value.length <= 5) {
-        showToastMethod("Please enter your full name");
+      if (!nameInput.value.trim()) {
+        showToastMethod("Please enter your name");
         return;
       }
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -116,7 +119,7 @@ export default function Contact() {
       </EmailNumberWrapper>
       <ButtonsWrapper>
         <PrimaryBtn onClick={handleOpenDialer} data-aos="zoom-in-up">
-          Schedule a call
+          Call me
         </PrimaryBtn>
         <SecondaryBtn onClick={handleCopyEmail} data-aos="zoom-in-up">
           <i className="bi bi-copy"></i> Copy email

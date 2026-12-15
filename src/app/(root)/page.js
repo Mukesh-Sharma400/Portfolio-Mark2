@@ -5,7 +5,7 @@ import { featuredSkills } from "@/app/data/skills";
 import { featuredProjectCards } from "@/app/data/projects";
 import { featuredTestimonials } from "@/app/data/testimonials";
 import Link from "next/link";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import copy from "clipboard-copy";
 import styled from "styled-components";
 import { useRouter } from "next/navigation";
@@ -19,7 +19,8 @@ import Masonry, { ResponsiveMasonry } from "react-responsive-masonry";
 
 export default function Home() {
   const router = useRouter();
-  const [showToast, setShowToast] = useState(false);
+  const timeoutRef = useRef(null);
+  const [toast, setToast] = useState({ visible: false, message: "" });
 
   const nameArray = [
     { char: "H" },
@@ -62,18 +63,21 @@ export default function Home() {
     { char: "." },
   ];
 
-  const showToastMethod = () => {
-    setShowToast(true);
-    const timeoutId = setTimeout(() => {
-      setShowToast(false);
+  const showToastMethod = (message) => {
+    setToast({ visible: true, message });
+    clearTimeout(timeoutRef.current);
+    timeoutRef.current = setTimeout(() => {
+      setToast((prev) => ({ ...prev, visible: false }));
     }, 3000);
-    return () => clearTimeout(timeoutId);
   };
 
-  const handleCopyEmail = () => {
-    const emailToCopy = profile.email;
-    copy(emailToCopy);
-    showToastMethod();
+  const handleCopyEmail = async () => {
+    try {
+      await copy(profile.email);
+      showToastMethod("Email copied to clipboard");
+    } catch {
+      showToastMethod("Couldn't copy the email address");
+    }
   };
 
   const showMoreMethod = (page) => {
@@ -90,8 +94,8 @@ export default function Home() {
 
   return (
     <BaseLayout>
-      <ToastWrapper $showToast={showToast}>
-        <Toast message="Email copied to clipboard" />
+      <ToastWrapper $showToast={toast.visible}>
+        <Toast message={toast.message} />
       </ToastWrapper>
       <IntroWrapper>
         <AvailableBadge>
