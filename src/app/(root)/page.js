@@ -1,16 +1,18 @@
 "use client";
 
+import { homePage } from "@/app/data/pages";
 import { profile } from "@/app/data/site";
 import { featuredSkills } from "@/app/data/skills";
 import { featuredProjectCards } from "@/app/data/projects";
 import { featuredTestimonials } from "@/app/data/testimonials";
 import Link from "next/link";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import copy from "clipboard-copy";
 import styled from "styled-components";
 import { useRouter } from "next/navigation";
 import { Toast } from "@/app/components/Toast";
 import { BaseLayout } from "@/app/components/BaseLayout";
+import { AnimatedText } from "@/app/components/AnimatedText";
 import { SkillItem } from "@/app/components/SkillItem";
 import { ProjectCard } from "@/app/components/ProjectCard";
 import { SectionHeader } from "@/app/components/SectionHeader";
@@ -19,61 +21,24 @@ import Masonry, { ResponsiveMasonry } from "react-responsive-masonry";
 
 export default function Home() {
   const router = useRouter();
-  const [showToast, setShowToast] = useState(false);
+  const timeoutRef = useRef(null);
+  const [toast, setToast] = useState({ visible: false, message: "" });
 
-  const nameArray = [
-    { char: "H" },
-    { char: "e" },
-    { char: "l" },
-    { char: "l" },
-    { char: "o" },
-    { char: "!", className: "me-2" },
-    { char: "I" },
-    { char: "’" },
-    { char: "m", className: "me-2" },
-    { char: "M" },
-    { char: "u" },
-    { char: "k" },
-    { char: "e" },
-    { char: "s" },
-    { char: "h", className: "me-2" },
-  ];
-
-  const descArray = [
-    { char: "C" },
-    { char: "o" },
-    { char: "d" },
-    { char: "e" },
-    { char: ".", className: "me-2" },
-    { char: "C" },
-    { char: "r" },
-    { char: "e" },
-    { char: "a" },
-    { char: "t" },
-    { char: "e" },
-    { char: ".", className: "me-2" },
-    { char: "C" },
-    { char: "o" },
-    { char: "n" },
-    { char: "q" },
-    { char: "u" },
-    { char: "e" },
-    { char: "r" },
-    { char: "." },
-  ];
-
-  const showToastMethod = () => {
-    setShowToast(true);
-    const timeoutId = setTimeout(() => {
-      setShowToast(false);
+  const showToastMethod = (message) => {
+    setToast({ visible: true, message });
+    clearTimeout(timeoutRef.current);
+    timeoutRef.current = setTimeout(() => {
+      setToast((prev) => ({ ...prev, visible: false }));
     }, 3000);
-    return () => clearTimeout(timeoutId);
   };
 
-  const handleCopyEmail = () => {
-    const emailToCopy = profile.email;
-    copy(emailToCopy);
-    showToastMethod();
+  const handleCopyEmail = async () => {
+    try {
+      await copy(profile.email);
+      showToastMethod("Email copied to clipboard");
+    } catch {
+      showToastMethod("Couldn't copy the email address");
+    }
   };
 
   const showMoreMethod = (page) => {
@@ -90,51 +55,23 @@ export default function Home() {
 
   return (
     <BaseLayout>
-      <ToastWrapper $showToast={showToast}>
-        <Toast message="Email copied to clipboard" />
+      <ToastWrapper $showToast={toast.visible}>
+        <Toast message={toast.message} />
       </ToastWrapper>
       <IntroWrapper>
         <AvailableBadge>
-          <AvailableDot /> Available for Work
+          <AvailableDot /> {profile.availability}
         </AvailableBadge>
         <MyName>
-          {nameArray.map(({ char, className }, index) => (
-            <span
-              key={index}
-              data-aos="fade-right"
-              data-aos-delay={`${(index + 1) * 100}`}
-              className={className}
-            >
-              {char}
-            </span>
-          ))}
+          <AnimatedText text={homePage.greeting} trailingSpace />
         </MyName>
         <MyDesc>
-          {descArray.map(({ char, className }, index) => (
-            <span
-              key={index}
-              data-aos="fade-right"
-              data-aos-delay={`${(index + 1) * 100}`}
-              className={className}
-            >
-              {char}
-            </span>
-          ))}
+          <AnimatedText text={homePage.tagline} />
         </MyDesc>
         <Location>
-          <i className="bi bi-geo-alt-fill"></i> Navi Mumbai, India
+          <i className="bi bi-geo-alt-fill"></i> {profile.location}
         </Location>
-        <MyStory>
-          <b>Full Stack Developer</b> specialized in delivering{" "}
-          <b>high-performance backend solutions</b> within{" "}
-          <b>financial technology</b> and <b>gaming</b> sectors. Expertise
-          includes designing{" "}
-          <b>scalable RESTful APIs, optimizing database operations</b>, and
-          managing <b>cloud deployments on OpenShift</b> to ensure{" "}
-          <b>service reliability</b>. Adept at collaborating in{" "}
-          <b>Agile environments</b> to deliver{" "}
-          <b>robust, secure, and user-centric applications</b>.
-        </MyStory>
+        <MyStory dangerouslySetInnerHTML={{ __html: homePage.intro }} />
         <ButtonsWrapper>
           <PrimaryBtn href="/about" data-aos="zoom-in-up">
             About me
@@ -144,7 +81,7 @@ export default function Home() {
           </SecondaryBtn>
         </ButtonsWrapper>
       </IntroWrapper>
-      <SectionHeader sectionHeading="Hall of Fame: My Best Work" />
+      <SectionHeader sectionHeading={homePage.projectsHeading} />
       <ProjectsWrapper>
         {featuredProjectCards.map((project, index) => (
           <ProjectCard key={index} project={project} />
@@ -160,7 +97,7 @@ export default function Home() {
           Browse Complete Collection
         </SecondaryBtn>
       </ShowMoreWrapper>
-      <SectionHeader sectionHeading="Proficiencies & Expertise" />
+      <SectionHeader sectionHeading={homePage.skillsHeading} />
       <SkillsWrapper>
         {featuredSkills.map((skill, index) => (
           <SkillItem key={index} skill={skill} index={index} />
@@ -174,7 +111,7 @@ export default function Home() {
           Explore Further Abilities
         </SecondaryBtn>
       </ShowMoreWrapper>
-      <SectionHeader sectionHeading="Voices of Appreciation" />
+      <SectionHeader sectionHeading={homePage.testimonialsHeading} />
       <TestimonialsWrapper>
         <ResponsiveMasonry columnsCountBreakPoints={{ 350: 1, 900: 2 }}>
           <Masonry gutter="16px">

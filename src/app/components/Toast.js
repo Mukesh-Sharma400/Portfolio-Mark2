@@ -6,7 +6,10 @@ export const Toast = ({ message }) => {
 
 const DisplayWrapper = styled.div`
   width: 400px;
-  height: 50px;
+  max-width: 90vw;
+  min-height: 50px;
+  padding: 5px 15px;
+  text-align: center;
   border-radius: 10px;
   font-size: 16px;
   display: flex;

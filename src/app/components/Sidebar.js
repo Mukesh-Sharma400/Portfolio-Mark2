@@ -1,10 +1,9 @@
-import { routes, socialLinks } from "@/app/data/site";
+import { profile, routes, socialLinks } from "@/app/data/site";
 import Link from "next/link";
 import Image from "next/image";
 import styled from "styled-components";
 import { ThemeSwitch } from "./ThemeSwitch";
 import { usePathname } from "next/navigation";
-import profilePic from "#/profile-picture.webp";
 
 export function Sidebar() {
   const pathname = usePathname();
@@ -15,14 +14,14 @@ export function Sidebar() {
         <PicNameWrapper className="gap-1">
           <Image
             className="rounded-3"
-            src={profilePic}
-            alt="Profile Picture"
+            src={profile.photo}
+            alt={profile.name}
             width={60}
             height={60}
           />
           <div>
-            <MyName>Mukesh Sharma</MyName>
-            <MyDesc>FULL STACK DEVELOPER</MyDesc>
+            <MyName>{profile.name}</MyName>
+            <MyDesc>{profile.role}</MyDesc>
           </div>
         </PicNameWrapper>
         <SocialLinksWrapper>

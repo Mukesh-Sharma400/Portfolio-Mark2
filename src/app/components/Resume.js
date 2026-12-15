@@ -1,9 +1,10 @@
+import { profile } from "@/app/data/site";
 import styled from "styled-components";
 
 export const Resume = () => {
   return (
     <DisplayWrapper
-      href="https://drive.google.com/file/d/1xxDSjREuSkkyRuOtyuRyTUZMYkhbp4RB/view?usp=sharing"
+      href={profile.resumeUrl}
       target="_blank"
       rel="noopener noreferrer"
       data-bs-toggle="tooltip"

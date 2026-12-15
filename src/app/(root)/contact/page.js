@@ -1,5 +1,6 @@
 "use client";
 
+import { contactPage } from "@/app/data/pages";
 import { profile } from "@/app/data/site";
 import copy from "clipboard-copy";
 import styled from "styled-components";
@@ -21,11 +22,6 @@ export default function Contact() {
   const [toast, setToast] = useState({ visible: false, message: "" });
   const [isSending, setIsSending] = useState(false);
 
-  const pageData = {
-    heading: "Contact",
-    description: "Get in touch for collaborations",
-  };
-
   const showToastMethod = (message) => {
     setToast({ visible: true, message });
     if (timeoutRef.current) {
@@ -41,10 +37,13 @@ export default function Contact() {
     window.location.href = telUrl;
   };
 
-  const handleCopyEmail = () => {
-    const emailToCopy = profile.email;
-    copy(emailToCopy);
-    showToastMethod("Email copied to clipboard");
+  const handleCopyEmail = async () => {
+    try {
+      await copy(profile.email);
+      showToastMethod("Email copied to clipboard");
+    } catch {
+      showToastMethod("Couldn't copy the email address");
+    }
   };
 
   const handleSendMessage = (e) => {
@@ -55,8 +54,8 @@ export default function Contact() {
       const nameInput = form.current.elements.from_name;
       const emailInput = form.current.elements.from_email;
       const messageInput = form.current.elements.message;
-      if (nameInput.value.length <= 5) {
-        showToastMethod("Please enter your full name");
+      if (!nameInput.value.trim()) {
+        showToastMethod("Please enter your name");
         return;
       }
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -103,7 +102,7 @@ export default function Contact() {
       <ToastWrapper $showToast={toast.visible}>
         <Toast message={toast.message} />
       </ToastWrapper>
-      <PageHeader pageData={pageData} />
+      <PageHeader pageData={contactPage} />
       <EmailNumberWrapper>
         <NumberWrapper>
           <Title>{profile.phoneDisplay}</Title>
@@ -116,14 +115,14 @@ export default function Contact() {
       </EmailNumberWrapper>
       <ButtonsWrapper>
         <PrimaryBtn onClick={handleOpenDialer} data-aos="zoom-in-up">
-          Schedule a call
+          Call me
         </PrimaryBtn>
         <SecondaryBtn onClick={handleCopyEmail} data-aos="zoom-in-up">
           <i className="bi bi-copy"></i> Copy email
         </SecondaryBtn>
       </ButtonsWrapper>
       <MessageWrapper>
-        <SectionHeader sectionHeading="Send a message" />
+        <SectionHeader sectionHeading={contactPage.formHeading} />
         <FormWrapper
           ref={form}
           onSubmit={handleSendMessage}
@@ -144,9 +143,9 @@ export default function Contact() {
           </SendBtn>
         </FormWrapper>
       </MessageWrapper>
-      <SectionHeader sectionHeading="View on Map" />
+      <SectionHeader sectionHeading={contactPage.mapHeading} />
       <GoogleMaps
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24866.562752799404!2d72.98647896047301!3d19.126320510200138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c0ae08fd4fcb%3A0xeb29360c730e957f!2sGhansoli%2C%20Navi%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1707053510196!5m2!1sen!2sin"
+        src={profile.mapEmbedUrl}
         loading="lazy"
         referrerPolicy="no-referrer-when-downgrade"
         data-aos="zoom-in-up"

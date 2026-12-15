@@ -1,5 +1,6 @@
 "use client";
 
+import { experiencePage } from "@/app/data/pages";
 import { experienceCertificates, experiences } from "@/app/data/experience";
 import Image from "next/image";
 import styled from "styled-components";
@@ -14,11 +15,6 @@ export default function Experience() {
     typeof window !== "undefined" ? window.innerWidth : 0,
   );
 
-  const pageData = {
-    heading: "Experience",
-    description: "Navigate through professional milestones and achievements",
-  };
-
   useEffect(() => {
     const handleResize = () => {
       setScreenWidth(window.innerWidth);
@@ -31,7 +27,7 @@ export default function Experience() {
 
   return (
     <BaseLayout>
-      <PageHeader pageData={pageData} />
+      <PageHeader pageData={experiencePage} />
       <ExperiencesWrapper>
         {experiences.map((experience, index) => (
           <React.Fragment key={index}>
@@ -77,7 +73,7 @@ export default function Experience() {
           </React.Fragment>
         ))}
       </ExperiencesWrapper>
-      <SectionHeader sectionHeading="Certificates" />
+      <SectionHeader sectionHeading={experiencePage.certificatesHeading} />
       <CertificatesWrapper>
         {experienceCertificates.map((certificate, index) => (
           <CertificateCard key={index} certificate={certificate} />

@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://mukesh-sharma.vercel.app/sitemap.xml

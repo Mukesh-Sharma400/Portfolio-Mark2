@@ -10,7 +10,7 @@ export const TestimonialCard = ({ testimonial }) => {
         <Image
           className="rounded-3"
           src={testimonial.image}
-          alt="Profile Picture"
+          alt={testimonial.name}
           width={50}
           height={50}
         />

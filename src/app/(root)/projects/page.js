@@ -1,5 +1,6 @@
 "use client";
 
+import { projectsPage } from "@/app/data/pages";
 import { projectCards } from "@/app/data/projects";
 import styled from "styled-components";
 import { BaseLayout } from "@/app/components/BaseLayout";
@@ -7,14 +8,9 @@ import { PageHeader } from "@/app/components/PageHeader";
 import { ProjectCard } from "@/app/components/ProjectCard";
 
 export default function Projects() {
-  const pageData = {
-    heading: "Projects",
-    description: "Explore a showcase of completed and ongoing projects",
-  };
-
   return (
     <BaseLayout>
-      <PageHeader pageData={pageData} />
+      <PageHeader pageData={projectsPage} />
       <ProjectsWrapper>
         {projectCards.map((project, index) => (
           <ProjectCard key={index} project={project} />

@@ -1,5 +1,6 @@
 "use client";
 
+import { educationPage } from "@/app/data/pages";
 import { educationCertificates, educations } from "@/app/data/education";
 import Image from "next/image";
 import styled from "styled-components";
@@ -14,11 +15,6 @@ export default function Education() {
     typeof window !== "undefined" ? window.innerWidth : 0,
   );
 
-  const pageData = {
-    heading: "Education",
-    description: "Explore academic achievements and qualifications",
-  };
-
   useEffect(() => {
     const handleResize = () => {
       setScreenWidth(window.innerWidth);
@@ -31,7 +27,7 @@ export default function Education() {
 
   return (
     <BaseLayout>
-      <PageHeader pageData={pageData} />
+      <PageHeader pageData={educationPage} />
       <EducationsWrapper>
         {educations.map((education, index) => (
           <React.Fragment key={index}>
@@ -74,7 +70,7 @@ export default function Education() {
           </React.Fragment>
         ))}
       </EducationsWrapper>
-      <SectionHeader sectionHeading="Certificates" />
+      <SectionHeader sectionHeading={educationPage.certificatesHeading} />
       <CertificatesWrapper>
         {educationCertificates.map((certificate, index) => (
           <CertificateCard key={index} certificate={certificate} />

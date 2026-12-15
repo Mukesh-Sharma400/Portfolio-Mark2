@@ -1,13 +1,16 @@
 "use client";
 
-import { interests, languages, skills } from "@/app/data/skills";
+import { aboutPage } from "@/app/data/pages";
+import { profile } from "@/app/data/site";
+import { interests, languages, skillCategories } from "@/app/data/skills";
 import Image from "next/image";
 import styled from "styled-components";
 import { useEffect, useState } from "react";
-import profilePic from "#/profile-picture.webp";
 import { BaseLayout } from "@/app/components/BaseLayout";
 import { SkillItem } from "@/app/components/SkillItem";
 import { SectionHeader } from "@/app/components/SectionHeader";
+
+const [firstParagraph, ...otherParagraphs] = aboutPage.story;
 
 export default function About() {
   const [screenWidth, setScreenWidth] = useState(
@@ -28,60 +31,31 @@ export default function About() {
     <BaseLayout>
       <IntroWrapper>
         <DetailsWrapper>
-          <MyName data-aos="fade-right">Mukesh Sharma</MyName>
+          <MyName data-aos="fade-right">{profile.name}</MyName>
           <MyDesc data-aos="fade-right" data-aos-delay="100">
-            FULL STACK DEVELOPER
+            {profile.role}
           </MyDesc>
-          <MyStory>
-            Hi, I'm Mukesh Sharma, a passionate Software Development Engineer
-            currently working at Valuefy Technologies Pvt Ltd. Previously, I
-            contributed to backend development and API design at Playerzpot
-            Media Pvt Ltd, and before that, I gained valuable experience as a
-            Junior Web Developer at AppAvengers Labs Pvt Ltd. My journey began
-            with an internship at NullClass, where I built a strong foundation
-            in the MERN Stack and developed an interest in building efficient,
-            scalable applications.
-          </MyStory>
+          <MyStory>{firstParagraph}</MyStory>
         </DetailsWrapper>
         <PicWrapper data-aos="fade-right" data-aos-delay="300">
           <Image
             className="rounded-3"
-            src={profilePic}
-            alt="Profile Picture"
+            src={profile.photo}
+            alt={profile.name}
             width={150}
             height={150}
           />
         </PicWrapper>
       </IntroWrapper>
-      <MyStory>
-        I specialize in both frontend and backend technologies, including
-        ReactJS, NextJS, Angular, Node.js, Express.js, MongoDB, SQL, and Redis.
-        I also work with tools and frameworks like Material UI, Tailwind CSS,
-        Bootstrap, and Styled Components to create responsive and modern
-        interfaces. While my primary focus lies in full-stack JavaScript
-        development, I have basic familiarity with DevOps tools such as Docker,
-        Jenkins, Git, and Postman, which help me understand and support the
-        deployment and integration processes.
-      </MyStory>
-      <MyStory>
-        As a self-motivated and detail-oriented developer, I constantly seek
-        opportunities to improve my skills and embrace new challenges. I enjoy
-        collaborating with teams, solving complex problems, and writing clean,
-        maintainable code that delivers real impact. If you're looking for a
-        dedicated professional who’s passionate about backend development and
-        full-stack web technologies, I’d be glad to connect and collaborate.
-      </MyStory>
+      {otherParagraphs.map((paragraph, index) => (
+        <MyStory key={index}>{paragraph}</MyStory>
+      ))}
+
       <SkillsSection id="skills">
-        <SectionHeader sectionHeading="Skills" />
-        {Object.entries(skills).map(([category, skills]) => (
-          <Category key={category}>
-            <CategoryTitle>
-              {category === "frontend"
-                ? "Frontend & UI"
-                : category === "backend"
-                  ? "Backend & Databases"
-                  : "DevOps & Tools"}
-            </CategoryTitle>
+        <SectionHeader sectionHeading={aboutPage.skillsHeading} />
+        {skillCategories.map(({ title, skills }) => (
+          <Category key={title}>
+            <CategoryTitle>{title}</CategoryTitle>
             <SkillsWrapper>
               {skills.map((skill, index) => (
                 <SkillItem key={index} skill={skill} index={index} />
@@ -91,7 +65,7 @@ export default function About() {
         ))}
       </SkillsSection>
       <InterestsSection>
-        <SectionHeader sectionHeading="Interests" />
+        <SectionHeader sectionHeading={aboutPage.interestsHeading} />
         <InterestsWrapper>
           {interests.map((interest, index) => (
             <Interest
@@ -106,7 +80,7 @@ export default function About() {
         </InterestsWrapper>
       </InterestsSection>
       <LanguagesSection>
-        <SectionHeader sectionHeading="Languages" />
+        <SectionHeader sectionHeading={aboutPage.languagesHeading} />
         <LanguagesWrapper>
           {languages.map((language, index) => (
             <Language
