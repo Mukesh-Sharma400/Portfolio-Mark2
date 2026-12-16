@@ -16,6 +16,7 @@ import aarthRealtorThumbnail from "#/aarth-realtor-thumbnail.webp";
 import visionHireSolutionsThumbnail from "#/vision-hire-solutions-thumbnail.webp";
 import tjfMotionPicturesThumbnail from "#/tjf-motion-pictures-thumbnail.webp";
 import vikasEnterprisesThumbnail from "#/vikas-enterprises-thumbnail.webp";
+import movieFinderThumbnail from "#/movie-finder-thumbnail.webp";
 import npsMutualFundModuleThumbnail from "#/nps-mutual-fund-module-thumbnail.webp";
 
 export const projects = {
@@ -133,6 +134,18 @@ export const projects = {
     source: "https://github.com/Mukesh-Sharma400/YouTube-Clone",
     timeline: "07/2023 - 08/2023",
     related: ["dashboard-webapp", "ecommerce-webapp"],
+  },
+  "movie-finder": {
+    name: "Movie Finder",
+    intro: "Movie Search Web Application",
+    description:
+      "Search films and series and see their ratings, plot, cast and awards. Built with React and Vite, it gets its data from the OMDb API through a serverless function that keeps the API key private. Visitors can filter by films or series, share a link to any search, and save favourites in their browser.",
+    image: movieFinderThumbnail,
+    tech: ["react", "vite", "omdb-api", "serverless"],
+    live: "https://movie-finder-amber.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Movie-Finder",
+    timeline: "05/2023",
+    related: ["youtube-clone", "dashboard-webapp"],
   },
   "dashboard-webapp": {
     name: "Dashboard Web App",
