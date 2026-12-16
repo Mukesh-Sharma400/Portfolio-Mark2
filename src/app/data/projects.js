@@ -1,4 +1,5 @@
 // All projects, keyed by URL slug (/projects/<slug>).
+// Leave out `live` or `source` when there is no link, and its button is hidden.
 // The projects page lists them in this order; the home page shows `featuredProjectSlugs`.
 
 import youtubeCloneThumbnail from "#/youtube-clone-thumbnail.webp";
@@ -11,6 +12,10 @@ import primeVideoCloneThumbnail from "#/prime-video-clone-thumbnail.webp";
 import socialNetworkThumbnail from "#/social-network-thumbnail.webp";
 import stackOverflowCloneThumbnail from "#/stack-overflow-clone-thumbnail.webp";
 import opinionTradingLeagueThumbnail from "#/opinion-trading-league-thumbnail.webp";
+import aarthRealtorThumbnail from "#/aarth-realtor-thumbnail.webp";
+import visionHireSolutionsThumbnail from "#/vision-hire-solutions-thumbnail.webp";
+import tjfMotionPicturesThumbnail from "#/tjf-motion-pictures-thumbnail.webp";
+import vikasEnterprisesThumbnail from "#/vikas-enterprises-thumbnail.webp";
 import npsMutualFundModuleThumbnail from "#/nps-mutual-fund-module-thumbnail.webp";
 
 export const projects = {
@@ -21,8 +26,6 @@ export const projects = {
       "These modules enable clients to manage investments efficiently, providing secure onboarding and transaction processing for NPS investors, while ensuring stable and compliant Mutual Fund operations through workflow improvements and bug fixes.",
     image: npsMutualFundModuleThumbnail,
     tech: ["node", "loopback", "oracle-sql"],
-    live: "/",
-    source: "/",
     timeline: "03/2025 - Present",
     related: ["opinion-trading-league", "social-network"],
   },
@@ -33,10 +36,56 @@ export const projects = {
       "These modules enable clients to integrate an opinion-based experience into their systems, enhancing engagement and driving revenue through predictions on real-world events like sports and stocks.",
     image: opinionTradingLeagueThumbnail,
     tech: ["node", "express", "postgres-sql", "redis"],
-    live: "/",
-    source: "/",
     timeline: "05/2024 - 02/2025",
     related: ["social-network", "memories-webapp"],
+  },
+  "aarth-realtor": {
+    name: "Aarth Realtor",
+    intro: "Aarth Realtor Company Website",
+    description:
+      "A website for Aarth Realtor, a real estate company in Navi Mumbai. Visitors can browse homes to buy or rent, meet the agents, read client reviews and get in touch by phone, email or the contact form.",
+    image: aarthRealtorThumbnail,
+    tech: ["nextjs", "styled-components", "redux-toolkit", "aos"],
+    live: "https://aarth-realtor.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/aarth-realtor",
+    timeline: "01/2026 - 02/2026",
+    related: ["vision-hire-solutions", "mj-interior"],
+  },
+  "vision-hire-solutions": {
+    name: "Vision Hire Solutions",
+    intro: "Job Portal Website",
+    description:
+      "A website for Vision Hire Solutions, a recruitment service for job seekers across India. Visitors can browse trending and recommended jobs with their average salaries, open a page for each job, and get in touch through a contact form.",
+    image: visionHireSolutionsThumbnail,
+    tech: ["nextjs", "styled-components", "bootstrap", "aos"],
+    live: "https://vision-hire-solutions.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/vision-hire-solutions",
+    timeline: "01/2025",
+    related: ["tjf-motion-pictures", "vikas-enterprises"],
+  },
+  "tjf-motion-pictures": {
+    name: "TJF Motion Pictures",
+    intro: "TJF Motion Pictures Company Website",
+    description:
+      "A website for TJF Motion Pictures, a Mumbai film production company that makes award-winning Hindi short films. It has a page for each film with its video and awards, a photo gallery, press coverage and a contact form, in a frosted-glass design lit by the film on screen.",
+    image: tjfMotionPicturesThumbnail,
+    tech: ["nextjs", "styled-components", "emailjs", "vercel-analytics"],
+    live: "https://tjf-motion-pictures.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/tjf-motion-pictures",
+    timeline: "01/2024 - 03/2024",
+    related: ["vikas-enterprises", "mj-interior"],
+  },
+  "vikas-enterprises": {
+    name: "Vikas Enterprises",
+    intro: "Vikas Enterprises Company Website",
+    description:
+      "A website for Vikas Enterprises, an interior design and renovation firm serving Navi Mumbai since 2001. It presents the services, completed projects, a photo gallery and client reviews, with quick ways to call, email or send a message.",
+    image: vikasEnterprisesThumbnail,
+    tech: ["nextjs", "styled-components", "bootstrap", "aos"],
+    live: "https://vikas-enterprises.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/vikas-enterprises",
+    timeline: "03/2024 - 04/2024",
+    related: ["mj-interior", "aarth-realtor"],
   },
   "social-network": {
     name: "SocialNetwork Web App",
@@ -45,8 +94,7 @@ export const projects = {
       "Discover a powerful MERN stack social network app, fueled by MongoDB, ExpressJS, ReactJS, and NodeJS. Experience seamless media management with Cloudinary integration and efficient email communication through SendGrid Email API. Leveraging React Hooks, CORS, Context/RESTful API, and a plethora of other cutting-edge technologies, this app redefines the social networking landscape.",
     image: socialNetworkThumbnail,
     tech: ["mongo", "express", "react", "node"],
-    live: "/",
-    source: "/",
+    source: "https://github.com/Mukesh-Sharma400/Sociopedia",
     timeline: "07/2022 - 09/2022",
     related: ["memories-webapp", "stack-overflow-clone"],
   },
@@ -57,8 +105,8 @@ export const projects = {
       "Experience the power of MERN stack in our Memories application! Harnessing MongoDB for data storage, ExpressJS for server-side development, ReactJS for dynamic user interfaces, and NodeJS for backend support. Integrated with Google OAuth for seamless login, Redux and Redux-Thunk for state management, and enhanced with React Hooks and CORS for flexibility. Delve into our rich feature set and unleash the potential of Context/RESTful API integration. Unleash your memories today!",
     image: memoriesWebappThumbnail,
     tech: ["mongo", "express", "react", "node"],
-    live: "/",
-    source: "/",
+    live: "https://memories-wheat.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Memories",
     timeline: "11/2022 - 12/2022",
     related: ["stack-overflow-clone", "youtube-clone"],
   },
@@ -69,8 +117,8 @@ export const projects = {
       "Discover a powerful Stack Overflow clone built on the MERN stack. Harness the potential of MongoDB, ExpressJS, ReactJS, and NodeJS, combined with advanced features like Axios, Redux, Redux-Thunk, React Hooks, CORS, and Context/RESTful API integration. Enjoy a seamless experience in a feature-rich environment for all your coding queries and discussions.",
     image: stackOverflowCloneThumbnail,
     tech: ["mongo", "express", "react", "node"],
-    live: "/",
-    source: "/",
+    live: "https://stackoverflow-mukesh.netlify.app",
+    source: "https://github.com/Mukesh-Sharma400/StackOverflow-Clone",
     timeline: "12/2022 - 01/2023",
     related: ["youtube-clone", "dashboard-webapp"],
   },
@@ -81,8 +129,8 @@ export const projects = {
       "The fully responsive YouTube Clone application built with React.js, the YouTube API, Axios, and Bootstrap aims to replicate the core functionality and user experience of YouTube while providing a seamless and intuitive interface for users to discover, watch, and engage with videos.",
     image: youtubeCloneThumbnail,
     tech: ["react", "bootstrap", "youtube-api", "axios"],
-    live: "/",
-    source: "/",
+    live: "https://you-tube-clone-orcin.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/YouTube-Clone",
     timeline: "07/2023 - 08/2023",
     related: ["dashboard-webapp", "ecommerce-webapp"],
   },
@@ -93,8 +141,8 @@ export const projects = {
       "Experience the ultimate MERN Stack Admin Dashboard - efficient, user-friendly, and powerful. Manage projects, visualize data with Nivo Charts, and enjoy seamless state management with Redux Toolkit. Our backend runs on Node JS, Express JS, Mongoose, and MongoDB, providing a robust foundation for your success. Take control of your data and productivity today!",
     image: dashboardWebappThumbnail,
     tech: ["mongo", "express", "react", "node"],
-    live: "/",
-    source: "/",
+    live: "https://dashboard-smoky-three.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Dashboard",
     timeline: "07/2023 - 08/2023",
     related: ["ecommerce-webapp", "prime-video-clone"],
   },
@@ -105,8 +153,7 @@ export const projects = {
       "Experience seamless online shopping with our React-based e-commerce app. Powered by ReactJS, Firebase, and Firestore, it utilizes Context API, AJAX, and React Hooks for smooth interactions. With Express, CORS, NodeJS, and RESTful API integration, it ensures secure and efficient data management. Enjoy a user-friendly interface and hassle-free transactions.",
     image: ecommerceWebappThumbnail,
     tech: ["react", "firebase", "axios", "stripe"],
-    live: "/",
-    source: "/",
+    source: "https://github.com/Mukesh-Sharma400/E-Commerce",
     timeline: "04/2022 - 06/2022",
     related: ["prime-video-clone", "netflix-clone"],
   },
@@ -117,8 +164,8 @@ export const projects = {
       "Discover a captivating streaming experience with our Prime Video clone website. Crafted with HTML, CSS, and Javascript, it offers a vast library of movies and TV shows for your enjoyment. Immerse yourself in high-quality content, user-friendly navigation, and personalized recommendations, all within a sleek and intuitive interface. Start binge-watching today!",
     image: primeVideoCloneThumbnail,
     tech: ["html", "css", "javascript"],
-    live: "/",
-    source: "/",
+    live: "https://prime-video-clone-lime.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Prime-Video-Clone",
     timeline: "11/2021 - 12/2021",
     related: ["netflix-clone", "mj-interior"],
   },
@@ -129,8 +176,8 @@ export const projects = {
       "Introducing our Netflix clone website! Built using HTML, CSS, and Javascript, this platform offers a seamless streaming experience. Enjoy a vast library of movies and TV shows, personalized recommendations, and user-friendly interface. Dive into the world of entertainment and binge-watch your favorite content at your convenience.",
     image: netflixCloneThumbnail,
     tech: ["html", "css", "javascript"],
-    live: "/",
-    source: "/",
+    live: "https://netflix-clone-mocha-seven-97.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Netflix-Clone",
     timeline: "10/2021 - 11/2021",
     related: ["mj-interior", "nps-mutual-fund-module"],
   },
@@ -141,8 +188,8 @@ export const projects = {
       "MJ Interior is a company of creative interior designers who have the ability to see the world through an aesthetic filter and transitioning the domain into the versions of their perspective, filled with captivating sights.",
     image: mjInteriorThumbnail,
     tech: ["nextjs", "styled-components", "react-hooks", "aos"],
-    live: "/",
-    source: "/",
+    live: "https://www.mjinterior.co.in",
+    source: "https://github.com/Mukesh-Sharma400/mj-interior",
     timeline: "02/2024 - 03/2024",
     related: ["nps-mutual-fund-module", "opinion-trading-league"],
   },

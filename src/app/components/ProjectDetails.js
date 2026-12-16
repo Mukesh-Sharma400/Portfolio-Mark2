@@ -30,14 +30,30 @@ export function ProjectDetails({ slug }) {
       </TagsWrapper>
       <Heading>{project.name}</Heading>
       <Description>{project.description}</Description>
-      <ButtonsWrapper>
-        <PrimaryBtn href={project.live} data-aos="zoom-in-up">
-          Live Preview
-        </PrimaryBtn>
-        <SecondaryBtn href={project.source} data-aos="zoom-in-up">
-          Source Code
-        </SecondaryBtn>
-      </ButtonsWrapper>
+      {(project.live || project.source) && (
+        <ButtonsWrapper>
+          {project.live && (
+            <PrimaryBtn
+              href={project.live}
+              target="_blank"
+              rel="noopener"
+              data-aos="zoom-in-up"
+            >
+              Live Preview
+            </PrimaryBtn>
+          )}
+          {project.source && (
+            <SecondaryBtn
+              href={project.source}
+              target="_blank"
+              rel="noopener"
+              data-aos="zoom-in-up"
+            >
+              Source Code
+            </SecondaryBtn>
+          )}
+        </ButtonsWrapper>
+      )}
       <ImageTimelineWrapper>
         <CurrentProjectImage src={project.image} alt={project.name} />
         <TimeLine data-aos="fade-right">
