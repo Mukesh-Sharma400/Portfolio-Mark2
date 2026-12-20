@@ -10,6 +10,7 @@ import dashboardWebappThumbnail from "#/dashboard-webapp-thumbnail.webp";
 import mjInteriorThumbnail from "#/mj-interior-thumbnail.webp";
 import primeVideoCloneThumbnail from "#/prime-video-clone-thumbnail.webp";
 import socialNetworkThumbnail from "#/social-network-thumbnail.webp";
+import sociopediaThumbnail from "#/sociopedia-thumbnail.webp";
 import stackOverflowCloneThumbnail from "#/stack-overflow-clone-thumbnail.webp";
 import opinionTradingLeagueThumbnail from "#/opinion-trading-league-thumbnail.webp";
 import aarthRealtorThumbnail from "#/aarth-realtor-thumbnail.webp";
@@ -102,6 +103,18 @@ export const projects = {
     timeline: "07/2022 - 09/2022",
     related: ["memories-webapp", "stack-overflow-clone"],
   },
+  sociopedia: {
+    name: "Sociopedia",
+    intro: "Social Media Web Application",
+    description:
+      "A social network built on the MERN stack. Members can share posts with images, like and comment, send friend requests and message their friends. There are notifications, friend suggestions based on mutual friends, a feed of friends' posts, and a light and dark mode.",
+    image: sociopediaThumbnail,
+    tech: ["mongo", "express", "react", "node"],
+    live: "https://sociopedia-tawny.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Sociopedia",
+    timeline: "01/2023",
+    related: ["dashboard-webapp", "stack-overflow-clone"],
+  },
   "memories-webapp": {
     name: "Memories Web App",
     intro: "Social Blog Web Application",
@@ -190,13 +203,13 @@ export const projects = {
     name: "Dashboard Web App",
     intro: "Data Visualization Web Application",
     description:
-      "Experience the ultimate MERN Stack Admin Dashboard - efficient, user-friendly, and powerful. Manage projects, visualize data with Nivo Charts, and enjoy seamless state management with Redux Toolkit. Our backend runs on Node JS, Express JS, Mongoose, and MongoDB, providing a robust foundation for your success. Take control of your data and productivity today!",
+      "An admin dashboard for an online store, built on the MERN stack and filled with demo data. It charts sales by day, month and category, maps customers by country, and lists products, customers and transactions with search and sorting. Every chart can be read as a table or downloaded as CSV.",
     image: dashboardWebappThumbnail,
     tech: ["mongo", "express", "react", "node"],
     live: "https://dashboard-smoky-three.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Dashboard",
     timeline: "07/2023 - 08/2023",
-    related: ["ecommerce-webapp", "prime-video-clone"],
+    related: ["sociopedia", "ecommerce-webapp"],
   },
   "ecommerce-webapp": {
     name: "E-Commerce Web App",
