@@ -49,9 +49,9 @@ export const projects = {
     name: "Aarth Realtor",
     intro: "Aarth Realtor Company Website",
     description:
-      "A website for Aarth Realtor, a real estate company in Navi Mumbai. Visitors can browse homes to buy or rent, meet the agents, read client reviews and get in touch by phone, email or the contact form.",
+      "A website for Aarth Realtor, a real estate company in Navi Mumbai. Visitors can compare starting prices to buy or rent, filter by type and budget, and estimate a monthly loan payment. Enquiries and job applications open in WhatsApp or email with the message already written.",
     image: aarthRealtorThumbnail,
-    tech: ["nextjs", "styled-components", "redux-toolkit", "aos"],
+    tech: ["nextjs", "react", "css"],
     live: "https://aarth-realtor.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/aarth-realtor",
     timeline: "01/2026 - 02/2026",
