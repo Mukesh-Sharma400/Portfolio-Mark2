@@ -290,7 +290,7 @@ export const projects = {
 export const featuredProjectSlugs = [
   "nps-mutual-fund-module",
   "opinion-trading-league",
-  "social-network",
+  "sociopedia",
   "memories-webapp",
 ];
 
