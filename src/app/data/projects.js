@@ -159,10 +159,9 @@ export const projects = {
     name: "SocialNetwork Web App",
     intro: "Social Media Web Application",
     description:
-      "An earlier social network built on the MERN stack with React hooks and the Context API. Members share posts with photos and videos, which are stored with Cloudinary, and the app sends its emails through the SendGrid API.",
+      "A social network built on the MERN stack with React hooks and the Context API. Members share posts with photos and videos, which are stored with Cloudinary, and the app sends its emails through the SendGrid API.",
     image: socialNetworkThumbnail,
     tech: ["mongo", "express", "react", "node"],
-    source: "https://github.com/Mukesh-Sharma400/Sociopedia",
     timeline: "07/2022 - 09/2022",
     related: ["ecommerce-webapp", "youtube-clone"],
   },
