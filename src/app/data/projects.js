@@ -159,7 +159,7 @@ export const projects = {
     name: "SocialNetwork Web App",
     intro: "Social Media Web Application",
     description:
-      "Discover a powerful MERN stack social network app, fueled by MongoDB, ExpressJS, ReactJS, and NodeJS. Experience seamless media management with Cloudinary integration and efficient email communication through SendGrid Email API. Leveraging React Hooks, CORS, Context/RESTful API, and a plethora of other cutting-edge technologies, this app redefines the social networking landscape.",
+      "An earlier social network built on the MERN stack with React hooks and the Context API. Members share posts with photos and videos, which are stored with Cloudinary, and the app sends its emails through the SendGrid API.",
     image: socialNetworkThumbnail,
     tech: ["mongo", "express", "react", "node"],
     source: "https://github.com/Mukesh-Sharma400/Sociopedia",
