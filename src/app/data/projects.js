@@ -35,7 +35,7 @@ export const projects = {
     image: npsMutualFundModuleThumbnail,
     tech: ["node", "loopback", "oracle-sql"],
     timeline: "03/2025 - Present",
-    related: ["opinion-trading-league", "social-network"],
+    related: ["opinion-trading-league", "aarth-realtor"],
   },
   "opinion-trading-league": {
     name: "Opinion Trading & League",
@@ -45,7 +45,7 @@ export const projects = {
     image: opinionTradingLeagueThumbnail,
     tech: ["node", "express", "postgres-sql", "redis"],
     timeline: "05/2024 - 02/2025",
-    related: ["social-network", "memories-webapp"],
+    related: ["aarth-realtor", "vision-hire-solutions"],
   },
   "aarth-realtor": {
     name: "Aarth Realtor",
@@ -57,7 +57,7 @@ export const projects = {
     live: "https://aarth-realtor.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/aarth-realtor",
     timeline: "01/2026 - 02/2026",
-    related: ["vision-hire-solutions", "mj-interior"],
+    related: ["vision-hire-solutions", "tjf-motion-pictures"],
   },
   "vision-hire-solutions": {
     name: "Vision Hire Solutions",
@@ -69,7 +69,7 @@ export const projects = {
     live: "https://vision-hire-solutions.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/vision-hire-solutions",
     timeline: "01/2025",
-    related: ["tjf-motion-pictures", "vikas-enterprises"],
+    related: ["tjf-motion-pictures", "mj-interior"],
   },
   "tjf-motion-pictures": {
     name: "TJF Motion Pictures",
@@ -81,7 +81,7 @@ export const projects = {
     live: "https://tjf-motion-pictures.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/tjf-motion-pictures",
     timeline: "01/2024 - 03/2024",
-    related: ["vikas-enterprises", "mj-interior"],
+    related: ["mj-interior", "vikas-enterprises"],
   },
   "mj-interior": {
     name: "MJ Interior",
@@ -93,7 +93,7 @@ export const projects = {
     live: "https://www.mjinterior.co.in",
     source: "https://github.com/Mukesh-Sharma400/mj-interior",
     timeline: "02/2024 - 03/2024",
-    related: ["nps-mutual-fund-module", "opinion-trading-league"],
+    related: ["vikas-enterprises", "sociopedia"],
   },
   "vikas-enterprises": {
     name: "Vikas Enterprises",
@@ -105,7 +105,7 @@ export const projects = {
     live: "https://vikas-enterprises.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/vikas-enterprises",
     timeline: "03/2024 - 04/2024",
-    related: ["mj-interior", "aarth-realtor"],
+    related: ["sociopedia", "dashboard-webapp"],
   },
   sociopedia: {
     name: "Sociopedia",
@@ -117,7 +117,7 @@ export const projects = {
     live: "https://sociopedia-tawny.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Sociopedia",
     timeline: "01/2023",
-    related: ["dashboard-webapp", "stack-overflow-clone"],
+    related: ["dashboard-webapp", "memories-webapp"],
   },
   "dashboard-webapp": {
     name: "Dashboard Web App",
@@ -129,7 +129,7 @@ export const projects = {
     live: "https://dashboard-smoky-three.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Dashboard",
     timeline: "07/2023 - 08/2023",
-    related: ["sociopedia", "ecommerce-webapp"],
+    related: ["memories-webapp", "stack-overflow-clone"],
   },
   "memories-webapp": {
     name: "Memories Web App",
@@ -141,7 +141,7 @@ export const projects = {
     live: "https://memories-wheat.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Memories",
     timeline: "11/2022 - 12/2022",
-    related: ["stack-overflow-clone", "youtube-clone"],
+    related: ["stack-overflow-clone", "social-network"],
   },
   "stack-overflow-clone": {
     name: "Stack Overflow Clone",
@@ -153,7 +153,7 @@ export const projects = {
     live: "https://stack-overflow-clone-omega-three.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/StackOverflow-Clone",
     timeline: "12/2022 - 01/2023",
-    related: ["youtube-clone", "dashboard-webapp"],
+    related: ["social-network", "ecommerce-webapp"],
   },
   "social-network": {
     name: "SocialNetwork Web App",
@@ -164,7 +164,7 @@ export const projects = {
     tech: ["mongo", "express", "react", "node"],
     source: "https://github.com/Mukesh-Sharma400/Sociopedia",
     timeline: "07/2022 - 09/2022",
-    related: ["memories-webapp", "stack-overflow-clone"],
+    related: ["ecommerce-webapp", "youtube-clone"],
   },
   "ecommerce-webapp": {
     name: "E-Commerce Web App",
@@ -176,7 +176,7 @@ export const projects = {
     live: "https://e-commerce-16tj.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/E-Commerce",
     timeline: "04/2022 - 06/2022",
-    related: ["prime-video-clone", "netflix-clone"],
+    related: ["youtube-clone", "movie-finder"],
   },
   "youtube-clone": {
     name: "YouTube Clone",
@@ -188,7 +188,7 @@ export const projects = {
     live: "https://you-tube-clone-orcin.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/YouTube-Clone",
     timeline: "07/2023 - 08/2023",
-    related: ["dashboard-webapp", "ecommerce-webapp"],
+    related: ["movie-finder", "power-player"],
   },
   "movie-finder": {
     name: "Movie Finder",
@@ -200,7 +200,7 @@ export const projects = {
     live: "https://movie-finder-amber.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Movie-Finder",
     timeline: "05/2023",
-    related: ["youtube-clone", "dashboard-webapp"],
+    related: ["power-player", "task-tracker"],
   },
   "power-player": {
     name: "Power Player",
@@ -212,7 +212,7 @@ export const projects = {
     live: "https://power-player.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Power-Player",
     timeline: "03/2024",
-    related: ["task-tracker", "movie-finder"],
+    related: ["task-tracker", "multi-step-form"],
   },
   "task-tracker": {
     name: "Task Tracker",
@@ -224,7 +224,7 @@ export const projects = {
     live: "https://task-tracker-five-rouge.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Task-Tracker",
     timeline: "11/2023",
-    related: ["age-calculator", "multi-step-form"],
+    related: ["multi-step-form", "password-generator"],
   },
   "multi-step-form": {
     name: "Multi-Step Form",
@@ -248,7 +248,7 @@ export const projects = {
     live: "https://password-generator-zeta-rust.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Password-Generator",
     timeline: "10/2023",
-    related: ["multi-step-form", "age-calculator"],
+    related: ["age-calculator", "prime-video-clone"],
   },
   "age-calculator": {
     name: "Age Calculator",
@@ -260,7 +260,7 @@ export const projects = {
     live: "https://age-calculator-mauve-phi.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Age-Calculator",
     timeline: "10/2023",
-    related: ["movie-finder", "stack-overflow-clone"],
+    related: ["prime-video-clone", "netflix-clone"],
   },
   "prime-video-clone": {
     name: "Prime Video Clone",
@@ -272,7 +272,7 @@ export const projects = {
     live: "https://prime-video-clone-lime.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Prime-Video-Clone",
     timeline: "11/2021 - 12/2021",
-    related: ["netflix-clone", "mj-interior"],
+    related: ["netflix-clone", "nps-mutual-fund-module"],
   },
   "netflix-clone": {
     name: "Netflix Clone",
@@ -284,7 +284,7 @@ export const projects = {
     live: "https://netflix-clone-mocha-seven-97.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Netflix-Clone",
     timeline: "10/2021 - 11/2021",
-    related: ["mj-interior", "nps-mutual-fund-module"],
+    related: ["nps-mutual-fund-module", "opinion-trading-league"],
   },
 };
 
