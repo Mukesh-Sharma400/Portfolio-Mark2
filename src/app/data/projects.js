@@ -18,6 +18,8 @@ import tjfMotionPicturesThumbnail from "#/tjf-motion-pictures-thumbnail.webp";
 import vikasEnterprisesThumbnail from "#/vikas-enterprises-thumbnail.webp";
 import movieFinderThumbnail from "#/movie-finder-thumbnail.webp";
 import ageCalculatorThumbnail from "#/age-calculator-thumbnail.webp";
+import multiStepFormThumbnail from "#/multi-step-form-thumbnail.webp";
+import passwordGeneratorThumbnail from "#/password-generator-thumbnail.webp";
 import npsMutualFundModuleThumbnail from "#/nps-mutual-fund-module-thumbnail.webp";
 
 export const projects = {
@@ -159,6 +161,30 @@ export const projects = {
     source: "https://github.com/Mukesh-Sharma400/Age-Calculator",
     timeline: "10/2023",
     related: ["movie-finder", "stack-overflow-clone"],
+  },
+  "multi-step-form": {
+    name: "Multi-Step Form",
+    intro: "Subscription Sign-Up Form",
+    description:
+      "A four-step sign-up form for a made-up gaming subscription. An order ticket updates its total as visitors choose a plan, monthly or yearly billing and add-ons. Each step is checked before moving on, and everything can be reviewed and changed before confirming.",
+    image: multiStepFormThumbnail,
+    tech: ["nextjs", "react", "styled-components"],
+    live: "https://multi-step-form-six-zeta.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Multi-Step-Form",
+    timeline: "10/2023 - 11/2023",
+    related: ["password-generator", "age-calculator"],
+  },
+  "password-generator": {
+    name: "Password Generator",
+    intro: "Secure Password Generator",
+    description:
+      "Makes strong random passwords in the browser, using its secure random generator, without sending or saving them. Visitors choose the length and character types, and can skip characters that look alike. The page changes colour with the strength of the password and estimates how long it would take to guess.",
+    image: passwordGeneratorThumbnail,
+    tech: ["nextjs", "react", "styled-components"],
+    live: "https://password-generator-zeta-rust.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Password-Generator",
+    timeline: "10/2023",
+    related: ["multi-step-form", "age-calculator"],
   },
   "dashboard-webapp": {
     name: "Dashboard Web App",
