@@ -173,6 +173,7 @@ export const projects = {
       "A demo shop for made-up phones, earphones and watches, built with React and Vite. Visitors can search, filter and sort, fill a basket that survives a refresh, check out and see past orders. Firebase handles the accounts, and a serverless function works out the prices and takes test card payments through Stripe.",
     image: ecommerceWebappThumbnail,
     tech: ["react", "vite", "firebase", "stripe", "serverless"],
+    live: "https://e-commerce-16tj.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/E-Commerce",
     timeline: "04/2022 - 06/2022",
     related: ["prime-video-clone", "netflix-clone"],
