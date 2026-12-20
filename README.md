@@ -2,6 +2,8 @@
 
 ![My Portfolio](./thumbnail.png)
 
+**Live site:** https://mukesh-sharma.vercel.app/
+
 I'm Mukesh Sharma, a Full Stack Developer currently working as a Software Development Engineer at Valuefy Technologies. This website brings together my experience, projects, skills and what people I've worked with have to say. It's built with Next.js, React and styled-components, with a light and dark theme.
 
 ## Home Page
@@ -45,5 +47,25 @@ Recommendations from team leads, colleagues, trainers and clients I've worked wi
 ## Contact Page
 
 Reach me by phone, copy my email address, or send a message directly through the contact form. You can also find me on GitHub, LinkedIn and other social platforms linked throughout the site.
+
+## Run it locally
+
+You need Node.js 24.
+
+```bash
+git clone https://github.com/Mukesh-Sharma400/Portfolio-Mark2.git
+cd Portfolio-Mark2
+npm install
+cp .env.example .env.local   # then fill in the EmailJS values
+npm run dev
+```
+
+Then open http://localhost:3000. The EmailJS values are only needed for the contact form.
+
+The content is in `src/app/data`. To add a project, put its picture in `public/assets` and add an entry to `projects.js`.
+
+## Author
+
+[Mukesh Sharma](https://mukesh-sharma.vercel.app/)
 
 Thank you for taking the time to explore my Portfolio Website. I look forward to collaborating with you and turning your ideas into reality!
