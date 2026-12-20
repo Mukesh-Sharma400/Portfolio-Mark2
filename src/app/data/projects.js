@@ -63,9 +63,9 @@ export const projects = {
     name: "Vision Hire Solutions",
     intro: "Job Portal Website",
     description:
-      "A website for Vision Hire Solutions, a recruitment service for job seekers across India. Visitors can browse trending and recommended jobs with their average salaries, open a page for each job, and get in touch through a contact form.",
+      "A job portal for India with three kinds of account. Job seekers keep a profile and resume, save jobs and follow their applications. Companies post jobs and review applicants. An admin approves companies and jobs before they appear. Built with Next.js, with an Express and MongoDB API behind it.",
     image: visionHireSolutionsThumbnail,
-    tech: ["nextjs", "styled-components", "bootstrap", "aos"],
+    tech: ["nextjs", "styled-components", "express", "mongo"],
     live: "https://vision-hire-solutions.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/vision-hire-solutions",
     timeline: "01/2025",
@@ -87,9 +87,9 @@ export const projects = {
     name: "MJ Interior",
     intro: "MJ Interior Company Website",
     description:
-      "MJ Interior is a company of creative interior designers who have the ability to see the world through an aesthetic filter and transitioning the domain into the versions of their perspective, filled with captivating sights.",
+      "A website for MJ Interior, an interior design and renovation company in Navi Mumbai, established in 2007. It presents the services, completed projects, a photo gallery and client reviews, and visitors can ask for a quote through a contact form.",
     image: mjInteriorThumbnail,
-    tech: ["nextjs", "styled-components", "react-hooks", "aos"],
+    tech: ["nextjs", "styled-components", "emailjs", "aos"],
     live: "https://www.mjinterior.co.in",
     source: "https://github.com/Mukesh-Sharma400/mj-interior",
     timeline: "02/2024 - 03/2024",
@@ -101,7 +101,7 @@ export const projects = {
     description:
       "A website for Vikas Enterprises, an interior design and renovation firm serving Navi Mumbai since 2001. It presents the services, completed projects, a photo gallery and client reviews, with quick ways to call, email or send a message.",
     image: vikasEnterprisesThumbnail,
-    tech: ["nextjs", "styled-components", "bootstrap", "aos"],
+    tech: ["nextjs", "styled-components", "emailjs", "aos"],
     live: "https://vikas-enterprises.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/vikas-enterprises",
     timeline: "03/2024 - 04/2024",
@@ -135,7 +135,7 @@ export const projects = {
     name: "Memories Web App",
     intro: "Social Blog Web Application",
     description:
-      "A place to share photos of where you've been and the stories behind them, built on the MERN stack. Visitors can search memories, browse them by tag and sort by most liked. Members can add, edit, like and comment, and photos are made smaller and cleared of hidden location data before they are uploaded.",
+      "A place to share photos of where you've been and the stories behind them, built on the MERN stack. Visitors can search memories, browse them by tag and sort by most liked. Members sign in with Google or a password to add, edit, like and comment, and photos are cleared of hidden location data before they are uploaded.",
     image: memoriesWebappThumbnail,
     tech: ["mongo", "express", "react", "node"],
     live: "https://memories-wheat.vercel.app",
@@ -170,9 +170,9 @@ export const projects = {
     name: "E-Commerce Web App",
     intro: "Shopping Web Application",
     description:
-      "Experience seamless online shopping with our React-based e-commerce app. Powered by ReactJS, Firebase, and Firestore, it utilizes Context API, AJAX, and React Hooks for smooth interactions. With Express, CORS, NodeJS, and RESTful API integration, it ensures secure and efficient data management. Enjoy a user-friendly interface and hassle-free transactions.",
+      "An online shop demo built with React. Visitors can sign up, fill a basket and go through checkout. Firebase handles the accounts and saves each order, the Context API keeps the basket, and card payments go through Stripe from an Express API that runs as a Firebase function.",
     image: ecommerceWebappThumbnail,
-    tech: ["react", "firebase", "axios", "stripe"],
+    tech: ["react", "firebase", "express", "stripe"],
     source: "https://github.com/Mukesh-Sharma400/E-Commerce",
     timeline: "04/2022 - 06/2022",
     related: ["prime-video-clone", "netflix-clone"],
@@ -181,9 +181,9 @@ export const projects = {
     name: "YouTube Clone",
     intro: "Copy of YouTube Application",
     description:
-      "The fully responsive YouTube Clone application built with React.js, the YouTube API, Axios, and Bootstrap aims to replicate the core functionality and user experience of YouTube while providing a seamless and intuitive interface for users to discover, watch, and engage with videos.",
+      "A video site in the style of YouTube, built with React and the YouTube Data API. Visitors can browse popular videos and categories, search for videos and channels, and watch with the description and more from the same channel alongside. It has light and dark themes, and the API key stays on the server.",
     image: youtubeCloneThumbnail,
-    tech: ["react", "bootstrap", "youtube-api", "axios"],
+    tech: ["react", "vite", "youtube-api", "serverless"],
     live: "https://you-tube-clone-orcin.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/YouTube-Clone",
     timeline: "07/2023 - 08/2023",
@@ -263,9 +263,9 @@ export const projects = {
   },
   "prime-video-clone": {
     name: "Prime Video Clone",
-    intro: "UI of Prime Video Landing Page",
+    intro: "Copy of Prime Video Design",
     description:
-      "Discover a captivating streaming experience with our Prime Video clone website. Crafted with HTML, CSS, and Javascript, it offers a vast library of movies and TV shows for your enjoyment. Immerse yourself in high-quality content, user-friendly navigation, and personalized recommendations, all within a sleek and intuitive interface. Start binge-watching today!",
+      "An unofficial copy of the Prime Video design, built with plain HTML, CSS and JavaScript. Visitors can browse 165 films and series in rows, search by title, genre or year, filter by movies or TV shows, see details for each title and keep a watchlist in their browser.",
     image: primeVideoCloneThumbnail,
     tech: ["html", "css", "javascript"],
     live: "https://prime-video-clone-lime.vercel.app",
@@ -275,9 +275,9 @@ export const projects = {
   },
   "netflix-clone": {
     name: "Netflix Clone",
-    intro: "UI of Netflix Landing Page",
+    intro: "Copy of Netflix Design",
     description:
-      "Introducing our Netflix clone website! Built using HTML, CSS, and Javascript, this platform offers a seamless streaming experience. Enjoy a vast library of movies and TV shows, personalized recommendations, and user-friendly interface. Dive into the world of entertainment and binge-watch your favorite content at your convenience.",
+      "An unofficial copy of the Netflix design, built with plain HTML, CSS and JavaScript. Visitors can browse 160 films and series in rows, search by title, genre or year, see details for each title, watch a trailer and keep their own list in the browser.",
     image: netflixCloneThumbnail,
     tech: ["html", "css", "javascript"],
     live: "https://netflix-clone-mocha-seven-97.vercel.app",
