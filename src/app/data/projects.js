@@ -25,6 +25,7 @@ import taskTrackerThumbnail from "#/task-tracker-thumbnail.webp";
 import powerPlayerThumbnail from "#/power-player-thumbnail.webp";
 import npsMutualFundModuleThumbnail from "#/nps-mutual-fund-module-thumbnail.webp";
 
+// Listed strongest first. The projects page shows them in this order.
 export const projects = {
   "nps-mutual-fund-module": {
     name: "NPS & Mutual Fund Module",
@@ -82,6 +83,18 @@ export const projects = {
     timeline: "01/2024 - 03/2024",
     related: ["vikas-enterprises", "mj-interior"],
   },
+  "mj-interior": {
+    name: "MJ Interior",
+    intro: "MJ Interior Company Website",
+    description:
+      "MJ Interior is a company of creative interior designers who have the ability to see the world through an aesthetic filter and transitioning the domain into the versions of their perspective, filled with captivating sights.",
+    image: mjInteriorThumbnail,
+    tech: ["nextjs", "styled-components", "react-hooks", "aos"],
+    live: "https://www.mjinterior.co.in",
+    source: "https://github.com/Mukesh-Sharma400/mj-interior",
+    timeline: "02/2024 - 03/2024",
+    related: ["nps-mutual-fund-module", "opinion-trading-league"],
+  },
   "vikas-enterprises": {
     name: "Vikas Enterprises",
     intro: "Vikas Enterprises Company Website",
@@ -94,17 +107,6 @@ export const projects = {
     timeline: "03/2024 - 04/2024",
     related: ["mj-interior", "aarth-realtor"],
   },
-  "social-network": {
-    name: "SocialNetwork Web App",
-    intro: "Social Media Web Application",
-    description:
-      "Discover a powerful MERN stack social network app, fueled by MongoDB, ExpressJS, ReactJS, and NodeJS. Experience seamless media management with Cloudinary integration and efficient email communication through SendGrid Email API. Leveraging React Hooks, CORS, Context/RESTful API, and a plethora of other cutting-edge technologies, this app redefines the social networking landscape.",
-    image: socialNetworkThumbnail,
-    tech: ["mongo", "express", "react", "node"],
-    source: "https://github.com/Mukesh-Sharma400/Sociopedia",
-    timeline: "07/2022 - 09/2022",
-    related: ["memories-webapp", "stack-overflow-clone"],
-  },
   sociopedia: {
     name: "Sociopedia",
     intro: "Social Media Web Application",
@@ -116,6 +118,18 @@ export const projects = {
     source: "https://github.com/Mukesh-Sharma400/Sociopedia",
     timeline: "01/2023",
     related: ["dashboard-webapp", "stack-overflow-clone"],
+  },
+  "dashboard-webapp": {
+    name: "Dashboard Web App",
+    intro: "Data Visualization Web Application",
+    description:
+      "An admin dashboard for an online store, built on the MERN stack and filled with demo data. It charts sales by day, month and category, maps customers by country, and lists products, customers and transactions with search and sorting. Every chart can be read as a table or downloaded as CSV.",
+    image: dashboardWebappThumbnail,
+    tech: ["mongo", "express", "react", "node"],
+    live: "https://dashboard-smoky-three.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Dashboard",
+    timeline: "07/2023 - 08/2023",
+    related: ["sociopedia", "ecommerce-webapp"],
   },
   "memories-webapp": {
     name: "Memories Web App",
@@ -141,6 +155,28 @@ export const projects = {
     timeline: "12/2022 - 01/2023",
     related: ["youtube-clone", "dashboard-webapp"],
   },
+  "social-network": {
+    name: "SocialNetwork Web App",
+    intro: "Social Media Web Application",
+    description:
+      "Discover a powerful MERN stack social network app, fueled by MongoDB, ExpressJS, ReactJS, and NodeJS. Experience seamless media management with Cloudinary integration and efficient email communication through SendGrid Email API. Leveraging React Hooks, CORS, Context/RESTful API, and a plethora of other cutting-edge technologies, this app redefines the social networking landscape.",
+    image: socialNetworkThumbnail,
+    tech: ["mongo", "express", "react", "node"],
+    source: "https://github.com/Mukesh-Sharma400/Sociopedia",
+    timeline: "07/2022 - 09/2022",
+    related: ["memories-webapp", "stack-overflow-clone"],
+  },
+  "ecommerce-webapp": {
+    name: "E-Commerce Web App",
+    intro: "Shopping Web Application",
+    description:
+      "Experience seamless online shopping with our React-based e-commerce app. Powered by ReactJS, Firebase, and Firestore, it utilizes Context API, AJAX, and React Hooks for smooth interactions. With Express, CORS, NodeJS, and RESTful API integration, it ensures secure and efficient data management. Enjoy a user-friendly interface and hassle-free transactions.",
+    image: ecommerceWebappThumbnail,
+    tech: ["react", "firebase", "axios", "stripe"],
+    source: "https://github.com/Mukesh-Sharma400/E-Commerce",
+    timeline: "04/2022 - 06/2022",
+    related: ["prime-video-clone", "netflix-clone"],
+  },
   "youtube-clone": {
     name: "YouTube Clone",
     intro: "Copy of YouTube Application",
@@ -165,17 +201,17 @@ export const projects = {
     timeline: "05/2023",
     related: ["youtube-clone", "dashboard-webapp"],
   },
-  "age-calculator": {
-    name: "Age Calculator",
-    intro: "Date of Birth Calculator",
+  "power-player": {
+    name: "Power Player",
+    intro: "Fantasy Cricket Feature Demo",
     description:
-      "Enter a date of birth to see an exact age in years, months and days, worked out on the calendar so leap years and short months are counted correctly. It also shows the progress through the current year of life, the date of the next birthday, the weekday of birth, and the weeks and days lived.",
-    image: ageCalculatorThumbnail,
-    tech: ["nextjs", "react", "styled-components"],
-    live: "https://age-calculator-mauve-phi.vercel.app",
-    source: "https://github.com/Mukesh-Sharma400/Age-Calculator",
-    timeline: "10/2023",
-    related: ["movie-finder", "stack-overflow-clone"],
+      "A working demo of a fantasy cricket feature, built with plain HTML, CSS and JavaScript. Visitors pick up to four players and two overs for each, and their points are multiplied by up to four times. It stops overs from clashing, filters and sorts the players, previews the boosted overs and saves the picks in the browser.",
+    image: powerPlayerThumbnail,
+    tech: ["html", "css", "javascript"],
+    live: "https://power-player.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Power-Player",
+    timeline: "03/2024",
+    related: ["task-tracker", "movie-finder"],
   },
   "task-tracker": {
     name: "Task Tracker",
@@ -188,18 +224,6 @@ export const projects = {
     source: "https://github.com/Mukesh-Sharma400/Task-Tracker",
     timeline: "11/2023",
     related: ["age-calculator", "multi-step-form"],
-  },
-  "power-player": {
-    name: "Power Player",
-    intro: "Fantasy Cricket Feature Demo",
-    description:
-      "A working demo of a fantasy cricket feature, built with plain HTML, CSS and JavaScript. Visitors pick up to four players and two overs for each, and their points are multiplied by up to four times. It stops overs from clashing, filters and sorts the players, previews the boosted overs and saves the picks in the browser.",
-    image: powerPlayerThumbnail,
-    tech: ["html", "css", "javascript"],
-    live: "https://power-player.vercel.app",
-    source: "https://github.com/Mukesh-Sharma400/Power-Player",
-    timeline: "03/2024",
-    related: ["task-tracker", "movie-finder"],
   },
   "multi-step-form": {
     name: "Multi-Step Form",
@@ -225,28 +249,17 @@ export const projects = {
     timeline: "10/2023",
     related: ["multi-step-form", "age-calculator"],
   },
-  "dashboard-webapp": {
-    name: "Dashboard Web App",
-    intro: "Data Visualization Web Application",
+  "age-calculator": {
+    name: "Age Calculator",
+    intro: "Date of Birth Calculator",
     description:
-      "An admin dashboard for an online store, built on the MERN stack and filled with demo data. It charts sales by day, month and category, maps customers by country, and lists products, customers and transactions with search and sorting. Every chart can be read as a table or downloaded as CSV.",
-    image: dashboardWebappThumbnail,
-    tech: ["mongo", "express", "react", "node"],
-    live: "https://dashboard-smoky-three.vercel.app",
-    source: "https://github.com/Mukesh-Sharma400/Dashboard",
-    timeline: "07/2023 - 08/2023",
-    related: ["sociopedia", "ecommerce-webapp"],
-  },
-  "ecommerce-webapp": {
-    name: "E-Commerce Web App",
-    intro: "Shopping Web Application",
-    description:
-      "Experience seamless online shopping with our React-based e-commerce app. Powered by ReactJS, Firebase, and Firestore, it utilizes Context API, AJAX, and React Hooks for smooth interactions. With Express, CORS, NodeJS, and RESTful API integration, it ensures secure and efficient data management. Enjoy a user-friendly interface and hassle-free transactions.",
-    image: ecommerceWebappThumbnail,
-    tech: ["react", "firebase", "axios", "stripe"],
-    source: "https://github.com/Mukesh-Sharma400/E-Commerce",
-    timeline: "04/2022 - 06/2022",
-    related: ["prime-video-clone", "netflix-clone"],
+      "Enter a date of birth to see an exact age in years, months and days, worked out on the calendar so leap years and short months are counted correctly. It also shows the progress through the current year of life, the date of the next birthday, the weekday of birth, and the weeks and days lived.",
+    image: ageCalculatorThumbnail,
+    tech: ["nextjs", "react", "styled-components"],
+    live: "https://age-calculator-mauve-phi.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Age-Calculator",
+    timeline: "10/2023",
+    related: ["movie-finder", "stack-overflow-clone"],
   },
   "prime-video-clone": {
     name: "Prime Video Clone",
@@ -271,18 +284,6 @@ export const projects = {
     source: "https://github.com/Mukesh-Sharma400/Netflix-Clone",
     timeline: "10/2021 - 11/2021",
     related: ["mj-interior", "nps-mutual-fund-module"],
-  },
-  "mj-interior": {
-    name: "MJ Interior",
-    intro: "MJ Interior Company Website",
-    description:
-      "MJ Interior is a company of creative interior designers who have the ability to see the world through an aesthetic filter and transitioning the domain into the versions of their perspective, filled with captivating sights.",
-    image: mjInteriorThumbnail,
-    tech: ["nextjs", "styled-components", "react-hooks", "aos"],
-    live: "https://www.mjinterior.co.in",
-    source: "https://github.com/Mukesh-Sharma400/mj-interior",
-    timeline: "02/2024 - 03/2024",
-    related: ["nps-mutual-fund-module", "opinion-trading-league"],
   },
 };
 
