@@ -21,6 +21,7 @@ import movieFinderThumbnail from "#/movie-finder-thumbnail.webp";
 import ageCalculatorThumbnail from "#/age-calculator-thumbnail.webp";
 import multiStepFormThumbnail from "#/multi-step-form-thumbnail.webp";
 import passwordGeneratorThumbnail from "#/password-generator-thumbnail.webp";
+import taskTrackerThumbnail from "#/task-tracker-thumbnail.webp";
 import npsMutualFundModuleThumbnail from "#/nps-mutual-fund-module-thumbnail.webp";
 
 export const projects = {
@@ -119,7 +120,7 @@ export const projects = {
     name: "Memories Web App",
     intro: "Social Blog Web Application",
     description:
-      "Experience the power of MERN stack in our Memories application! Harnessing MongoDB for data storage, ExpressJS for server-side development, ReactJS for dynamic user interfaces, and NodeJS for backend support. Integrated with Google OAuth for seamless login, Redux and Redux-Thunk for state management, and enhanced with React Hooks and CORS for flexibility. Delve into our rich feature set and unleash the potential of Context/RESTful API integration. Unleash your memories today!",
+      "A place to share photos of where you've been and the stories behind them, built on the MERN stack. Visitors can search memories, browse them by tag and sort by most liked. Members can add, edit, like and comment, and photos are made smaller and cleared of hidden location data before they are uploaded.",
     image: memoriesWebappThumbnail,
     tech: ["mongo", "express", "react", "node"],
     live: "https://memories-wheat.vercel.app",
@@ -174,6 +175,18 @@ export const projects = {
     source: "https://github.com/Mukesh-Sharma400/Age-Calculator",
     timeline: "10/2023",
     related: ["movie-finder", "stack-overflow-clone"],
+  },
+  "task-tracker": {
+    name: "Task Tracker",
+    intro: "Daily Task Planner",
+    description:
+      "A task list built around the day. Today's tasks are sorted by time, with a line that shows the current time between what has passed and what comes next. It also lists late and upcoming tasks, shows the week at a glance, gives reminders while it is open, and saves everything in the browser.",
+    image: taskTrackerThumbnail,
+    tech: ["angular", "typescript", "vitest"],
+    live: "https://task-tracker-five-rouge.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Task-Tracker",
+    timeline: "11/2023",
+    related: ["age-calculator", "multi-step-form"],
   },
   "multi-step-form": {
     name: "Multi-Step Form",
