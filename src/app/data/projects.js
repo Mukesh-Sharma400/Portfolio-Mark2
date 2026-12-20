@@ -22,6 +22,7 @@ import ageCalculatorThumbnail from "#/age-calculator-thumbnail.webp";
 import multiStepFormThumbnail from "#/multi-step-form-thumbnail.webp";
 import passwordGeneratorThumbnail from "#/password-generator-thumbnail.webp";
 import taskTrackerThumbnail from "#/task-tracker-thumbnail.webp";
+import powerPlayerThumbnail from "#/power-player-thumbnail.webp";
 import npsMutualFundModuleThumbnail from "#/nps-mutual-fund-module-thumbnail.webp";
 
 export const projects = {
@@ -187,6 +188,18 @@ export const projects = {
     source: "https://github.com/Mukesh-Sharma400/Task-Tracker",
     timeline: "11/2023",
     related: ["age-calculator", "multi-step-form"],
+  },
+  "power-player": {
+    name: "Power Player",
+    intro: "Fantasy Cricket Feature Demo",
+    description:
+      "A working demo of a fantasy cricket feature, built with plain HTML, CSS and JavaScript. Visitors pick up to four players and two overs for each, and their points are multiplied by up to four times. It stops overs from clashing, filters and sorts the players, previews the boosted overs and saves the picks in the browser.",
+    image: powerPlayerThumbnail,
+    tech: ["html", "css", "javascript"],
+    live: "https://power-player.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Power-Player",
+    timeline: "03/2024",
+    related: ["task-tracker", "movie-finder"],
   },
   "multi-step-form": {
     name: "Multi-Step Form",
