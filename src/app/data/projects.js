@@ -17,6 +17,7 @@ import visionHireSolutionsThumbnail from "#/vision-hire-solutions-thumbnail.webp
 import tjfMotionPicturesThumbnail from "#/tjf-motion-pictures-thumbnail.webp";
 import vikasEnterprisesThumbnail from "#/vikas-enterprises-thumbnail.webp";
 import movieFinderThumbnail from "#/movie-finder-thumbnail.webp";
+import ageCalculatorThumbnail from "#/age-calculator-thumbnail.webp";
 import npsMutualFundModuleThumbnail from "#/nps-mutual-fund-module-thumbnail.webp";
 
 export const projects = {
@@ -115,10 +116,10 @@ export const projects = {
     name: "Stack Overflow Clone",
     intro: "Copy of Stack Overflow Application",
     description:
-      "Discover a powerful Stack Overflow clone built on the MERN stack. Harness the potential of MongoDB, ExpressJS, ReactJS, and NodeJS, combined with advanced features like Axios, Redux, Redux-Thunk, React Hooks, CORS, and Context/RESTful API integration. Enjoy a seamless experience in a feature-rich environment for all your coding queries and discussions.",
+      "A question and answer site in the style of Stack Overflow, built on the MERN stack. Visitors can search questions, browse them by tag and sort by votes. Members can ask and answer questions, vote, format code in their posts and edit their profile, with every change checked against its owner on the server.",
     image: stackOverflowCloneThumbnail,
     tech: ["mongo", "express", "react", "node"],
-    live: "https://stackoverflow-mukesh.netlify.app",
+    live: "https://stack-overflow-clone-omega-three.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/StackOverflow-Clone",
     timeline: "12/2022 - 01/2023",
     related: ["youtube-clone", "dashboard-webapp"],
@@ -146,6 +147,18 @@ export const projects = {
     source: "https://github.com/Mukesh-Sharma400/Movie-Finder",
     timeline: "05/2023",
     related: ["youtube-clone", "dashboard-webapp"],
+  },
+  "age-calculator": {
+    name: "Age Calculator",
+    intro: "Date of Birth Calculator",
+    description:
+      "Enter a date of birth to see an exact age in years, months and days, worked out on the calendar so leap years and short months are counted correctly. It also shows the progress through the current year of life, the date of the next birthday, the weekday of birth, and the weeks and days lived.",
+    image: ageCalculatorThumbnail,
+    tech: ["nextjs", "react", "styled-components"],
+    live: "https://age-calculator-mauve-phi.vercel.app",
+    source: "https://github.com/Mukesh-Sharma400/Age-Calculator",
+    timeline: "10/2023",
+    related: ["movie-finder", "stack-overflow-clone"],
   },
   "dashboard-webapp": {
     name: "Dashboard Web App",
