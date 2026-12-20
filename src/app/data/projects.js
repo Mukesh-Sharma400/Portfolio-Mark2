@@ -65,7 +65,7 @@ export const projects = {
     description:
       "A job portal for India with three kinds of account. Job seekers keep a profile and resume, save jobs and follow their applications. Companies post jobs and review applicants. An admin approves companies and jobs before they appear. Built with Next.js, with an Express and MongoDB API behind it.",
     image: visionHireSolutionsThumbnail,
-    tech: ["nextjs", "styled-components", "express", "mongo"],
+    tech: ["nextjs", "styled-components", "node", "express", "mongo"],
     live: "https://vision-hire-solutions.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/vision-hire-solutions",
     timeline: "01/2025",
@@ -113,7 +113,7 @@ export const projects = {
     description:
       "A social network built on the MERN stack. Members can share posts with images, like and comment, send friend requests and message their friends. There are notifications, friend suggestions based on mutual friends, a feed of friends' posts, and a light and dark mode.",
     image: sociopediaThumbnail,
-    tech: ["mongo", "express", "react", "node"],
+    tech: ["mongo", "express", "react", "node", "redux", "material-ui"],
     live: "https://sociopedia-tawny.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Sociopedia",
     timeline: "01/2023",
@@ -125,7 +125,7 @@ export const projects = {
     description:
       "An admin dashboard for an online store, built on the MERN stack and filled with demo data. It charts sales by day, month and category, maps customers by country, and lists products, customers and transactions with search and sorting. Every chart can be read as a table or downloaded as CSV.",
     image: dashboardWebappThumbnail,
-    tech: ["mongo", "express", "react", "node"],
+    tech: ["mongo", "express", "react", "node", "redux", "material-ui", "nivo"],
     live: "https://dashboard-smoky-three.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Dashboard",
     timeline: "07/2023 - 08/2023",
@@ -137,7 +137,7 @@ export const projects = {
     description:
       "A place to share photos of where you've been and the stories behind them, built on the MERN stack. Visitors can search memories, browse them by tag and sort by most liked. Members sign in with Google or a password to add, edit, like and comment, and photos are cleared of hidden location data before they are uploaded.",
     image: memoriesWebappThumbnail,
-    tech: ["mongo", "express", "react", "node"],
+    tech: ["mongo", "express", "react", "node", "vite", "react-query"],
     live: "https://memories-wheat.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/Memories",
     timeline: "11/2022 - 12/2022",
@@ -149,7 +149,7 @@ export const projects = {
     description:
       "A question and answer site in the style of Stack Overflow, built on the MERN stack. Visitors can search questions, browse them by tag and sort by votes. Members can ask and answer questions, vote, format code in their posts and edit their profile, with every change checked against its owner on the server.",
     image: stackOverflowCloneThumbnail,
-    tech: ["mongo", "express", "react", "node"],
+    tech: ["mongo", "express", "react", "node", "vite", "redux"],
     live: "https://stack-overflow-clone-omega-three.vercel.app",
     source: "https://github.com/Mukesh-Sharma400/StackOverflow-Clone",
     timeline: "12/2022 - 01/2023",
