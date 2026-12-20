@@ -170,9 +170,9 @@ export const projects = {
     name: "E-Commerce Web App",
     intro: "Shopping Web Application",
     description:
-      "An online shop demo built with React. Visitors can sign up, fill a basket and go through checkout. Firebase handles the accounts and saves each order, the Context API keeps the basket, and card payments go through Stripe from an Express API that runs as a Firebase function.",
+      "A demo shop for made-up phones, earphones and watches, built with React and Vite. Visitors can search, filter and sort, fill a basket that survives a refresh, check out and see past orders. Firebase handles the accounts, and a serverless function works out the prices and takes test card payments through Stripe.",
     image: ecommerceWebappThumbnail,
-    tech: ["react", "firebase", "express", "stripe"],
+    tech: ["react", "vite", "firebase", "stripe", "serverless"],
     source: "https://github.com/Mukesh-Sharma400/E-Commerce",
     timeline: "04/2022 - 06/2022",
     related: ["prime-video-clone", "netflix-clone"],
